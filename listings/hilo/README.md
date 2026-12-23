@@ -6,7 +6,7 @@ The number guessing game, both ways round. Guess the C64's secret number (1–10
 |---|---|
 | Category | Games |
 | Language | Commodore BASIC V2 |
-| Length | 102 lines, 17 blocks (4,236 bytes) |
+| Length | 103 lines, 17 blocks (4,298 bytes) |
 | Keys | <kbd>1</kbd>–<kbd>3</kbd> on the menus; digits, INST/DEL and RETURN for a guess; <kbd>H</kbd>/<kbd>L</kbd>/<kbd>Y</kbd> when the C64 guesses; <kbd>Q</kbd> quits |
 | Special keys | None (the `^` is the up-arrow key) |
 | Article | [HI-LO: Guess the Number, or Let the C64 Guess Yours](https://www.timetravelplay.com/c64/2026/12/hilo.html) |

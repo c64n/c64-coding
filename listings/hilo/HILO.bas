@@ -59,8 +59,8 @@
 565 y=12:gosub 640:print chr$(150);"no number is left: did you"
 570 print tab(2);"change your mind?";left$(sp$,15):goto 790
 580 lo=g:hi=g:gosub 650:gosub 690
-585 y=12:gosub 640:print chr$(158);"got it: ";mid$(str$(g),2);" in";t;
-586 print "guesses.";left$(sp$,10)
+585 y=12:gosub 640:print chr$(158);"got it: ";mid$(str$(g),2);" in ";
+586 print mid$(str$(t),2);" guesses.";left$(sp$,10)
 588 print:print tab(2);chr$(5);"halving the range each time, it never"
 589 print tab(2);"needs more than";p;"for 1 to";mx:goto 790
 600 rem ---- clear the screen and print the title ----
@@ -74,7 +74,8 @@
 665 print tab(1);left$(sp$,38):if g=0 then 670
 667 print chr$(145);tab(1+int((g-1)*38/mx));chr$(158);"^":rem under the guess
 670 print tab(1);chr$(152);"1";tab(39-md);mid$(str$(mx),2)
-675 print:print tab(1);chr$(5);"somewhere from";lo;"to";hi;"     ":return
+675 print:print tab(1);chr$(5);"somewhere from ";mid$(str$(lo),2);
+677 print " to ";mid$(str$(hi),2);"      ":return:rem spaces wipe old digits
 680 rem ---- a short note at pitch f ----
 685 poke sd+4,16:poke sd+1,f:poke sd+4,17:return
 690 for i=1 to 3:f=20+i*10:gosub 680:for w=1 to 120:next:next:return:rem tune
