@@ -2,6 +2,8 @@
 
 The number guessing game, both ways round. Guess the C64's secret number (1–100, 1–500 or 1–1000) while a number line shows which numbers are still possible, or think of a number and let the C64 find it by halving the range: never more than seven guesses for 1–100.
 
+![The number line shrinking in VICE](hilo.gif)
+
 | | |
 |---|---|
 | Category | Games |
@@ -15,6 +17,8 @@ The number guessing game, both ways round. Guess the C64's secret number (1–10
 
 - [`HILO.bas`](HILO.bas) – the listing, with a remark on most lines. Type every letter without SHIFT; the remarks after `:rem` can be left out.
 - [`HILO.prg`](HILO.prg) – ready to run: drag it onto a VICE window.
+- [`hilo.gif`](hilo.gif), [`hilo-demo.mp4`](hilo-demo.mp4) – recorded in VICE.
+- [`hilo-menu.png`](hilo-menu.png), [`hilo-range.png`](hilo-range.png), [`hilo-play.png`](hilo-play.png), [`hilo-win.png`](hilo-win.png), [`hilo-c64.png`](hilo-c64.png), [`hilo-lab.png`](hilo-lab.png) – screenshots.
 
 ## How it is built
 
