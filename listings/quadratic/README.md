@@ -14,7 +14,7 @@ Solves a·x² + b·x + c = 0 on the Commodore 64. It prints the equation as you 
 | Keys | Type a, b and c, each followed by RETURN; <kbd>Y</kbd> for another equation |
 | Special keys | None |
 | Video | [YouTube](https://youtu.be/Xx1kqtxLHrw) |
-| Article | [Quadratic Equations: Solving ax²+bx+c=0 in BASIC](https://c64n.blogspot.com/2026/11/quadratic-equations.html) |
+| Article | [Quadratic Equations: Solving ax²+bx+c=0 in BASIC](https://www.timetravelplay.com/c64/2026/11/quadratic-equations.html) |
 
 ## Files
 

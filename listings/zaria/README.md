@@ -14,7 +14,7 @@ Three dice for the Commodore 64. Press a key and the dice tumble, slowing down w
 | Keys | Any key rolls, <kbd>Q</kbd> quits |
 | Special keys | None, everything is typed as `CHR$()` |
 | Video | [YouTube](https://youtu.be/lFGR9E6wPSw) |
-| Article | [ZARIA: Three Dice on the Commodore 64](https://c64n.blogspot.com/2026/11/zaria-three-dice-on-commodore-64.html) |
+| Article | [ZARIA: Three Dice on the Commodore 64](https://www.timetravelplay.com/c64/2026/11/zaria-three-dice-on-commodore-64.html) |
 
 ## Files
 

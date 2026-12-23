@@ -18,6 +18,7 @@ body:
         - CLOCK
         - DODGE
         - RESISTOR
+        - HILO
         - Other (write it below)
     validations:
       required: true
@@ -43,7 +44,7 @@ body:
     attributes:
       label: Where did you see it?
       options:
-        - On the site (c64n.blogspot.com)
+        - On the site (timetravelplay.com/c64)
         - In the .bas file
         - When running the .prg
         - In a YouTube video

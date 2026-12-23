@@ -12,7 +12,7 @@ A ball bouncing round the screen, drawn straight into screen memory with `POKE`.
 | Keys | <kbd>+</kbd> faster, <kbd>-</kbd> slower, <kbd>Q</kbd> quits |
 | Special keys | None |
 | Video | [YouTube](https://youtu.be/wRbRXAkrrSI) |
-| Article | [The Bouncing Ball: Animation with POKE](https://c64n.blogspot.com/2026/11/the-bouncing-ball-animation-with-poke.html) |
+| Article | [The Bouncing Ball: Animation with POKE](https://www.timetravelplay.com/c64/2026/11/the-bouncing-ball-animation-with-poke.html) |
 
 ## Files
 
